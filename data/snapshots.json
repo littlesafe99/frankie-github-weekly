@@ -1,5 +1,103 @@
 [
   {
+    "date": "2026-12-21",
+    "capturedAt": "2026-12-21T06:37:55.904Z",
+    "source": "https://github.com/trending?since=weekly",
+    "kind": "live",
+    "repos": [
+      {
+        "rank": 1,
+        "name": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars": 21262,
+        "weeklyStars": 9491
+      },
+      {
+        "rank": 2,
+        "name": "openai/plugins",
+        "url": "https://github.com/openai/plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "stars": 12501,
+        "weeklyStars": 3746
+      },
+      {
+        "rank": 3,
+        "name": "shanraisshan/claude-code-best-practice",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "stars": 74545,
+        "weeklyStars": 4495
+      },
+      {
+        "rank": 4,
+        "name": "twobirdsfly/Hentai-Park",
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "stars": 22070,
+        "weeklyStars": 10070
+      },
+      {
+        "rank": 5,
+        "name": "Ray-lea/Argus",
+        "url": "https://github.com/Ray-lea/Argus",
+        "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "language": "Rust",
+        "stars": 29818,
+        "weeklyStars": 11319
+      },
+      {
+        "rank": 6,
+        "name": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "stars": 7431,
+        "weeklyStars": 4287
+      },
+      {
+        "rank": 7,
+        "name": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "stars": 43388,
+        "weeklyStars": 4725
+      },
+      {
+        "rank": 8,
+        "name": "abhinavxd/libredesk",
+        "url": "https://github.com/abhinavxd/libredesk",
+        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "language": "Go",
+        "stars": 5639,
+        "weeklyStars": 1662
+      },
+      {
+        "rank": 9,
+        "name": "google-gemini/gemini-skills",
+        "url": "https://github.com/google-gemini/gemini-skills",
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "language": "Python",
+        "stars": 7497,
+        "weeklyStars": 2090
+      },
+      {
+        "rank": 10,
+        "name": "magnitudedev/magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "stars": 23505,
+        "weeklyStars": 4510
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "capturedAt": "2026-12-14T15:01:38.553Z",
     "source": "https://github.com/trending?since=weekly",
